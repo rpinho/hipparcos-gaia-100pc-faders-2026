@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "Blind 24.75-Year Hipparcos-Gaia DR3 Search for Slowly Fading Solar Analogs Within 100 pc"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/hipparcos-gaia-100pc-faders-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered photometric technosignature search comparing
+  Hipparcos (epoch 1991.25) and Gaia DR3 (epoch 2016.0) over a 24.75-year
+  baseline across 20,874 cross-matched stars within 100 pc (5,837 solar
+  analogs; 3,350 internal-clean; 3,309 non-Bulge, normal-RUWE). Calibrated
+  pre-unblinding on a disjoint 105-333 pc shell (44,607 stars) passing 15/15
+  control gates (0/7,752 validation FPR; 0/3,000 scrambled FPR) and audited
+  to VERDICT: ACCEPT in Round 2 by an independent blind CLEAN_ROOM referee.
+  Unblinding yields 0 credible slow-fading technosignature solar analogs after
+  refuting both frozen-pipeline survivors (HIP 88739 and HIP 88650) as a
+  Galactic-Bulge Hipparcos-IFOV background crowding bias (51-59 Gaia stars
+  within 15 arcsec, RUWE 0.609-0.616). Exact efficiency-adjusted 95% Poisson
+  CL upper limits constrain slow achromatic fading to < 0.091% for Delta H_p
+  in [0.06, 4.0) mag on N = 3,309 (< 0.116% in [0.050, 0.060), < 0.142% in
+  [0.050, 0.055), < 0.127% at |b| > 20 deg, < 0.188% strict frozen k = 2).
+  Directed by Ricardo Pinho; pipeline implementation, statistical analysis,
+  and independent blind CLEAN_ROOM refereeing were performed with AI
+  assistance; all numbers reproduced bit-for-bit from public VizieR, IRSA
+  Gaia DR3 TAP, SIMBAD, and AAVSO VSX catalogs. Not externally peer-reviewed.
+keywords:
+  - SETI
+  - technosignatures
+  - Dyson spheres
+  - Hipparcos
+  - Gaia DR3
+  - solar analogs
+  - photometry
+  - open science
