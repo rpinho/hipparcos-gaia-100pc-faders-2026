@@ -1,5 +1,7 @@
 # Blind 24.75-Year Hipparcos–Gaia DR3 Search for Slowly Fading Solar Analogs Within 100 pc
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163598.svg)](https://doi.org/10.5281/zenodo.25163598)
+
 A blind, pre-registered photometric technosignature search comparing **Hipparcos (epoch 1991.25)** and **Gaia DR3 (epoch 2016.0)** over a **24.75-year** baseline across **20,874** cross-matched stars within 100 pc (`5,837` solar analogs; `3,350` internal-clean; `3,309` non-Bulge, normal-`RUWE`), calibrated strictly on a disjoint `105–333 pc` reference shell (`44,607` stars) before unblinding.
 
 ---
@@ -95,6 +97,16 @@ python3 -m src.fetch_data --mode target
 python3 -m src.unblind
 python3 -m src.grief_audit
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or analysis, please cite:
+
+- Pinho, R. (2026). *Blind 24.75-Year Hipparcos–Gaia DR3 Search for Slowly Fading Solar Analogs Within 100 pc* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25163598 (Concept DOI: https://doi.org/10.5281/zenodo.25163597)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 
