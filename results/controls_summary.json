@@ -1,0 +1,200 @@
+{
+  "ALL_GATES_PASSED": true,
+  "gates": {
+    "gate1_cal_bias_a_solar_lt_0.003": true,
+    "gate1_cal_bias_b_solar_lt_0.003": true,
+    "gate1_cal_scatter_a_solar_lt_0.015": true,
+    "gate1_cal_scatter_b_solar_lt_0.015": true,
+    "gate2_inj_mod_recall_a_ge_0.85": true,
+    "gate2_inj_mod_recall_b_ge_0.85": true,
+    "gate2_inj_strong_recall_a_ge_0.98": true,
+    "gate2_inj_strong_recall_b_ge_0.98": true,
+    "gate2_inj_subthresh_fpr_a_lt_0.05": true,
+    "gate2_inj_subthresh_fpr_b_lt_0.05": true,
+    "gate3_real_val_fpr_ab_lt_0.002": true,
+    "gate3_scrambled_null_fpr_ab_lt_0.002": true,
+    "gate4_lpv_recovery_a_ge_0.70": true,
+    "gate4_lpv_recovery_b_ge_0.70": true,
+    "gate4_lpv_veto_c_ge_0.90": true
+  },
+  "calibration_metrics": {
+    "n_train_std": 8060,
+    "n_val_std": 8181,
+    "n_val_std_solar_color": 732,
+    "model_a_val_median_all": -0.0002325778975631465,
+    "model_a_val_mad_sigma_all": 0.0027815826369954697,
+    "model_a_val_median_solar": -0.00038816732164548284,
+    "model_a_val_mad_sigma_solar": 0.0035838790191540086,
+    "model_a_spline_vs_poly_max_abs_diff_solar": 0.0005317480038673494,
+    "model_b_nu": 2.7213088011993385,
+    "model_b_sigma_0": 0.001851007965750678,
+    "model_b_val_median_all": -0.00011573195936698255,
+    "model_b_val_mad_sigma_all": 0.0029028449477725023,
+    "model_b_val_median_solar": -0.0006137628510662907,
+    "model_b_val_mad_sigma_solar": 0.0036196794830845604,
+    "val_clean_veto_pass_frac": 0.9475614228089475
+  },
+  "injection_metrics": {
+    "n_injections": 3000,
+    "sub_threshold_0.03_0.04": {
+      "n": 600,
+      "recall_a": 0.03166666666666667,
+      "recall_b": 0.028333333333333332,
+      "recall_ab": 0.028333333333333332,
+      "median_dhp_recovery_err_a": -0.00030283860105834864,
+      "median_dhp_recovery_err_b": -0.0004720025059096432
+    },
+    "boundary_0.04_0.06": {
+      "n": 450,
+      "recall_a": 0.4777777777777778,
+      "recall_b": 0.4533333333333333,
+      "recall_ab": 0.44222222222222224,
+      "median_dhp_recovery_err_a": -0.00026174834492360965,
+      "median_dhp_recovery_err_b": -0.0005204196302692685
+    },
+    "moderate_0.06_0.10": {
+      "n": 900,
+      "recall_a": 1.0,
+      "recall_b": 0.9988888888888889,
+      "recall_ab": 0.9988888888888889,
+      "median_dhp_recovery_err_a": -0.0006392746803458096,
+      "median_dhp_recovery_err_b": -0.0009436537429035122
+    },
+    "strong_0.10_0.50": {
+      "n": 1050,
+      "recall_a": 1.0,
+      "recall_b": 1.0,
+      "recall_ab": 1.0,
+      "median_dhp_recovery_err_a": -0.0008607465211559334,
+      "median_dhp_recovery_err_b": -0.0010028340572073857
+    }
+  },
+  "null_metrics": {
+    "n_real_clean_val_standards": 7752,
+    "real_val_fp_a": 1,
+    "real_val_fp_b": 0,
+    "real_val_fp_ab": 0,
+    "real_val_fpr_ab": 0.0,
+    "real_val_brightening_sym_a": 1,
+    "n_scrambled_nulls": 3000,
+    "scrambled_fp_a": 0,
+    "scrambled_fp_b": 0,
+    "scrambled_fp_ab": 0,
+    "scrambled_fpr_ab": 0.0
+  },
+  "lpv_metrics": {
+    "n_lpv_high_amp_shp_ge_0.15": 1155,
+    "lpv_abs_excursion_recovery_a": 0.8069264069264069,
+    "lpv_abs_excursion_recovery_b": 0.7991341991341991,
+    "lpv_strict_ehp_z_recovery_a": 0.47186147186147187,
+    "lpv_strict_ehp_z_recovery_b": 0.45281385281385284,
+    "lpv_faded_positive_a_count": 92,
+    "lpv_faded_positive_b_count": 13,
+    "lpv_median_abs_dhp_a": 0.2277402721350139,
+    "lpv_model_c_veto_rate": 1.0
+  },
+  "assumption_diagnostics": {
+    "saturation_bins": {
+      "G<5.0": {
+        "n": 81,
+        "median_dhp_a": -0.00847085913751311,
+        "mad_sigma_a": 0.003992208899670657,
+        "frac_gt_0.05_a": 0.0,
+        "median_dhp_b": -0.002558559737540378,
+        "frac_trigger_b": 0.0
+      },
+      "5.0<=G<6.0": {
+        "n": 615,
+        "median_dhp_a": -0.001404313954894043,
+        "mad_sigma_a": 0.0030865533277588827,
+        "frac_gt_0.05_a": 0.0,
+        "median_dhp_b": -0.0005638900245159562,
+        "frac_trigger_b": 0.0
+      },
+      "6.0<=G<8.0": {
+        "n": 8863,
+        "median_dhp_a": -3.590555588139921e-05,
+        "mad_sigma_a": 0.0023695902110863094,
+        "frac_gt_0.05_a": 0.0002256572266726842,
+        "median_dhp_b": 6.288193403669595e-05,
+        "frac_trigger_b": 0.0001128286133363421
+      },
+      "8.0<=G<=10.5": {
+        "n": 12945,
+        "median_dhp_a": -0.0012851419542165843,
+        "mad_sigma_a": 0.004183477331034357,
+        "frac_gt_0.05_a": 0.0027809965237543454,
+        "median_dhp_b": -0.0010229054157360196,
+        "frac_trigger_b": 0.0011587485515643105
+      }
+    },
+    "hipparcos_blended_binaries": {
+      "n_hip_binaries": 4017,
+      "hip_binaries_frac_dhp_gt_0.05_a": 0.5322379885486681,
+      "hip_binaries_frac_dhp_gt_0.15_a": 0.3291013193925815,
+      "hip_binaries_frac_dhp_lt_neg0.05_a": 0.0037341299477221808,
+      "hip_binaries_median_dhp_a": 0.058928957868216614,
+      "hip_binaries_p95_dhp_a": 0.6650248667757757,
+      "clean_singles_frac_dhp_gt_0.05_a": 0.0017424798239178284,
+      "clean_singles_p95_dhp_a": 0.008676307929995403
+    },
+    "metallicity_and_bv_drift": {
+      "n_solar_val_with_mh": 553,
+      "mh_slope_mag_per_dex": 0.00019189956457151417,
+      "mh_pearson_r": 0.009853474571413938,
+      "mh_shift_across_1dex_mag": 0.00019189956457151417,
+      "n_solar_val_with_bv": 689,
+      "bv_slope_mag_per_mag": 0.0024385884138323592,
+      "bv_pearson_r": 0.0311065062676539
+    }
+  },
+  "model_a_params": {
+    "knots": [
+      0.5,
+      0.7,
+      0.82,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "color_bins": [
+      0.3,
+      0.6,
+      0.75,
+      0.9,
+      1.1,
+      1.35,
+      1.6
+    ],
+    "bin_sigmas": [
+      0.004,
+      0.004,
+      0.004642515697570389,
+      0.004,
+      0.004,
+      0.004
+    ],
+    "global_sigma": 0.004,
+    "poly_coeffs": [
+      -0.12810746581856547,
+      0.5846295248579504,
+      -0.9810661404018821,
+      0.8082436565360492,
+      0.03679615901909995,
+      0.03974426632637097
+    ]
+  },
+  "model_b_params": {
+    "beta": [
+      -0.0060540232376766106,
+      0.3605143224076674,
+      -0.019201442093504665,
+      0.02208789625739646,
+      0.004235429263109217,
+      0.0010198866154363714,
+      -0.6229861567121666
+    ],
+    "nu": 2.7213088011993385,
+    "sigma_0": 0.001851007965750678
+  }
+}

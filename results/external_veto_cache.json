@@ -1,0 +1,32 @@
+{
+  "simbad": {
+    "113786": {
+      "main_id": "HD 218028",
+      "otype": "PM*",
+      "sp_type": "G5",
+      "all_otypes": "*|**|NIR|PM*|Ro*|V*|X"
+    },
+    "88650": {
+      "main_id": "HD 165155",
+      "otype": "PM*",
+      "sp_type": "G8V",
+      "all_otypes": "*|NIR|PM*"
+    },
+    "88739": {
+      "main_id": "HD 165409",
+      "otype": "*",
+      "sp_type": "G3V",
+      "all_otypes": "*|NIR"
+    }
+  },
+  "vsx": {
+    "113786": {
+      "Name": "ASAS J230236+7630.3",
+      "Type": "ROT",
+      "max": "8.752",
+      "min": "0.090",
+      "Period": "2.598000000000",
+      "_r": "2.56"
+    }
+  }
+}
